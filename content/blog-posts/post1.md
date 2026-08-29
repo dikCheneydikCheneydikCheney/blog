@@ -1,6 +1,6 @@
 +++
 title = "Why I chose HUGO to build my blog."
-date = 2025-01-07
+date = 2026-01-07
 description = "TLDR: I don't want to type in raw HTML for hours on end."
 +++
 
