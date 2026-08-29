@@ -110,7 +110,7 @@ Then to made it persistent via systemd that just auto added that previous line u
 
 Funnily enough, this was not my first DEFCON. This was my second. My first DEFCON was DEFCON 31. This is where I met my ride or die buddies at. At DEFCON 31, I walked in as a NOOB, met some awesome people (who're probably reading this post! Love ya Obi, Justus, S0lidStat3, Neko. Without y'all, DEFCON 31 and 34 wouldn't have been as fun.) I had to skip other DEFCONS as I simply can't afford the ticket price.
 
-DEFCON 34 I was initially planning on skipping as well, only due to not having enough money to justify the price and not enough money for lodging. This is where a friend of mine, Stoner (who works with the Red Team Alliance) messaged me. For context, I brought him to his first-ever con, which was CACTUSCON. He remembered that and thanked me uberly for bringing him to that event. (shoutout to you Stoner, I don't give ya enough credit where it's due) 
+DEFCON 34 I was initially planning on skipping as well, only due to not having enough money to justify the price and not enough money for lodging. This is where a friend of mine, Stoner (who works with the Red Team Alliance) messaged me. For context, I brought him to his first-ever con, which was CACTUSCON. He remembered that and thanked me uberly for bringing him to that event. (shoutout to you Stoner, I don't give ya enough credit where it's due. Additionally you can find his youtube channel here: https://youtube.com/@stoner.n.friends?si=kZaF3kWLU04LOwYz) 
 
 Anywho, Stoner gave me an awesome proposition. "We need volunteers for DC34 for the Red Team Tools Booth; if you volunteer, we can get you a ticket, and you can stay at my place."
 
