@@ -22,4 +22,6 @@ description = "Homepage"
 
 # ATTENTION!
 
-This site and it's owner is in NO WAY, SHAPE, OR FORM affiliated with the United States "Department of War". This is a Information Security Blog ran by an undergrad. For more information, please head over to "About-Me". Thanks!
+This site and its owner are in NO WAY, SHAPE, OR FORM affiliated with the United States "Department of War". This is a Information Security Blog run by an undergrad. 
+
+My name is Justis "Jaym0" Murray. If you're curious about me, please read the "About-me" section of the blog. Thanks!
