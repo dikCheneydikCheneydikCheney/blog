@@ -5,7 +5,7 @@ description = "Who am I?"
 
 # Howdy everyone, my name is Justis.
 
-I am currently a 22-year-old Cyber Operations (Engineering focus) student at the University of Arizona with a heavy defensive background. I have an underlying interest in Reverse Engineering, Network Pentesting, Malware Development, Web App Pentesting, and more. Admittedly, I'm still a SKID at heart (aren't we all) and always will be a skid. Bear with me throughout these posts as they may seem elementary at times.
+I am currently a 23-year-old Cyber Operations (Engineering focus) student at the University of Arizona with a heavy defensive background. I have an underlying interest in Reverse Engineering, Network Pentesting, Malware Development, Web App Pentesting, and more. Admittedly, I'm still a SKID at heart (aren't we all) and always will be a skid. Bear with me throughout these posts as they may seem elementary at times.
 
 # What is the purpose of this site?
 
