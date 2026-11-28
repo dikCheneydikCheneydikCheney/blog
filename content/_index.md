@@ -31,4 +31,7 @@ My name is Justis "Jaym0" Murray. If you're curious about me, please read the "A
 === Friends: Check 'Em Out! ===
 {{< /center >}}
 
-[![IDK/IDC:3](/idk-network.gif)](https://idk.darkwire.network)
+{{< sidebyside >}}
+[![IDK/IDC:3](/idk-network.gif)](https://idk.darkwire.network) 
+[![MyCoolButton](/jaym0.gif)](https://www.departmentofwarfare.org) 
+{{< /sidebyside >}}

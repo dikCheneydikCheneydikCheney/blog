@@ -1,0 +1,21 @@
+<!-- <style>
+    .sidebyside {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0.75rem !important;
+    }
+    .sidebyside p {
+        display: contents !important;
+    }
+    .sidebyside a,
+    .sidebyside img {
+        display: inline-block !important;
+        margin: 0 !important;
+    }
+</style> -->
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px;">
+    {{ .Inner | markdownify }}
+</div>
